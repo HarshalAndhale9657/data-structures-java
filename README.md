@@ -38,13 +38,11 @@ Complexities are the standard ones for the algorithm used; only a few are stated
 | Backtracking | `Backtracking1/` | N-Queens, subsets of a string, permutations, grid paths, array backtracking demo |
 | OOP | `oops/` | Classes, constructors, copy constructor, getters/setters, inheritance (single, multilevel, hierarchical), abstract classes |
 
-## Known gaps
+## Work in progress
 
-- Empty or placeholder files: `Backtracking1/Sudoku.java`, `Stacks/duplicateParenthesis.java`, `Stacks/maxAreaOfHistogram.java`, `Striver DSA list/basics/patterns.java`.
-- `HashMapCode.java` and the heap in `Priority Queue/Classroom.java` are unfinished.
-- Not every file has been checked for correct output. Two worth a second look before relying on them: `ContainerWithMostWater.storeWater2` (uses the larger of the two heights) and `GridProblem.gridWays` (the first recursive call passes `+1` instead of `i + 1`).
-- `LinkedList/mergeSort.java` does not compile as committed (`ll.mergeSort` is not found on the list class).
-- The repository also holds early C and Python practice files (`c language cwh/`, `PythonChp1/`) and committed `.class`/`.exe` binaries.
+- Placeholders still to write: `Backtracking1/Sudoku.java`, `Stacks/duplicateParenthesis.java`, `Stacks/maxAreaOfHistogram.java`, `Striver DSA list/basics/patterns.java`.
+- Unfinished: the hand-written hash map (`HashMapCode.java`), the heap `add` in `Priority Queue/Classroom.java`, and `LinkedList/mergeSort.java` (it calls a `mergeSort` method the list class doesn't have yet).
+- Early C and Python practice files also live here (`c language cwh/`, `PythonChp1/`).
 
 ## Compile and run
 
